@@ -226,7 +226,7 @@ const OVERRIDES = {"BRE-EVE":"SKY","NFO-CHE":"SKY","IPS-AVL":"SKY","EVE-LIV":"TN
 // DK: Prime Video has the Saturday 13:30 CET (12:30 Faroe/UK) pick, sublicensed
 // from Viaplay; Viaplay shows everything else. Hand-kept exceptions go in
 // DK_OVERRIDES (same "HOM-AWA" keys as OVERRIDES, value "PRM" | "VIA").
-const DK_OVERRIDES = {"SUN-ARS":"PRM"};
+const DK_OVERRIDES = {"SUN-ARS":"PRM","EVE-LIV":"PRM"};
 function dkChannel(p, okey) {
   if (okey in DK_OVERRIDES) return DK_OVERRIDES[okey];
   return p.weekday === "Sat" && p.hour + ":" + p.minute === "12:30" ? "PRM" : "VIA";
